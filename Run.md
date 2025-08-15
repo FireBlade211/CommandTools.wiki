@@ -6,17 +6,17 @@ The `run` tool allows you to run applications with many parameters.
 ```bat
 run <PATH> [<ARGS>] [options]
 ```
-**Parameters** [⬇️](#parameters)<br>
+**Parameters** [⬇️](#parameters "Scroll to section")<br>
 <br>
 \<PATH\><br>
 [\<ARGS\>]<br><br>
-**Flags** [⬇️](#flags)<br>
+**Flags** [⬇️](#flags "Scroll to section")<br>
 - `-n` (`--noShellExec`)
 - `-d` (`--workingDir`)
 - `-u` (`--user`)
 - `-p` (`--password`)
 - `-w` (`--noCreateWindow`)
-<br>...and 8 more
+<br>[...and 8 more](#flags "Scroll to section")
 
 # Parameters
 - **\<PATH\>** *The file path to start.*
@@ -44,10 +44,11 @@ Specify the initial window style the process should be created with. Available o
   - `Maximized`: The maximized window style. A window with this style fills the screen, and can't be moved around, so dragging its title bar simply restores it.
   - `Minimized`: The window is minimized. It's not visible, and it only appears in the taskbar. Unlike `Hidden`, a window with this style still appears in the taskbar and can be restored.
 - `-env` (`--environment`)<br>
- A JSON string specifying environment variables to start the process with. For longer strings, use a response file (`.rsp`) with `@filename.rsp`. Example:
-```bat
-run "C:\Program Files\ProcessInfoViewer\ProcessInfoViewer.exe" -env @myresponsefile.rsp
-```
+ A JSON string specifying environment variables to start the process with. For longer strings, use a response file (`.rsp`) with `@filename.rsp`. 
+ Example:
+    ```bat
+    run "C:\Program Files\ProcessInfoViewer\ProcessInfoViewer.exe" -env @myresponsefile.rsp
+    ```
 - `-oev` (`--overenv`)<br>
 Override the environment variables for the process instead of appending them to the existing ones when combined with `--environment` (`-env`).
 - `-t` (`--title`)<br>
