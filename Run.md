@@ -51,7 +51,7 @@ run "C:\Program Files\ProcessInfoViewer\ProcessInfoViewer.exe" -env @myresponsef
 - `-oev` (`--overenv`)<br>
 Override the environment variables for the process instead of appending them to the existing ones when combined with `--environment` (`-env`).
 - `-t` (`--title`)<br>
- Override the title of the main window of the application if the application is a GUI app. Warning! Sometimes fails with short paths. If it doesn't work, try to expand the path. For example, change `notepad.exe` to `C:\Windows\System32\notepad.exe`.
+ Override the title of the main window of the application if the application is a GUI app. **Warning!** Sometimes fails with short paths. If it doesn't work, try to expand the path. For example, change `notepad.exe` to `C:\Windows\System32\notepad.exe`.
    <details>
      <summary>
        <b>How it works</b> (technical explanation)
@@ -64,8 +64,8 @@ Override the environment variables for the process instead of appending them to 
    </details>
 
 # Examples
-```bat
-run "C:\Windows\System32\notepad.exe" -at "Notepad with Custom Title!!!11!!!"
+```cmd
+run "C:\Windows\System32\notepad.exe" -t "Notepad with Custom Title!!!11!!!"
 run "cmd.exe" --workingDir "D:\MyDirectory"
 run "cmd.exe" -a
 ```
