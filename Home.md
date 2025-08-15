@@ -7,7 +7,7 @@ Welcome to the CommandTools wiki! This wiki provides documentation for all the C
 
 | Name | Description | Syntax |
 |------|-------------|--------|
-| `run` | Run a file from a file path with different flags. | `run <PATH> [<ARGS>] [options]` | <!-- All the options are too long to list here -->
+| [`run`](run "Go to docs for Run") | Run a file from a file path with different flags. | `run <PATH> [<ARGS>] [options]` | <!-- All the options are too long to list here -->
 | `sysinfo` | View information about your system. | `sysinfo [-?] [--version] [--noart]` |
 | `process` | Provides tools to manage Windows processes. | `process [list\|kill] [name\|pid] [-w] [SELECT]` |
 
