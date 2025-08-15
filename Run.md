@@ -37,7 +37,7 @@ If this flag is specified, `run` will tell Windows not to create a window for th
 Start the process as an administrator. This is done by setting the launch verb to **runas** when calling the Windows API. Support for other verbs may be added in the future (maybe through a --verb flag?)
 - `-o`, `-i`, `-e` (`--redirout`, `--redirin`, `--redirerr`)<br>
 Redirect the standard output (`stdout`), standard input (`stdin`), or standard error stream of the application to `run`'s standard output, input, or error stream. This means, whatever the application outputs to the console that doesn't belong in the other streams, will get outputted by `run`.
-- `-s` (`--windowStyle`)
+- `-s` (`--windowStyle`)<br>
 Specify the initial window style the process should be created with. Available options are:
   - `Hidden`: The hidden window style. Windows displays a hidden window by not drawing it. A hidden window cannot receive input. If used, the `-n` or `--noShellExec` flags cannot be set.
   - `Normal`: The normal, visible window style. Windows displays a window with this style on the screen.
