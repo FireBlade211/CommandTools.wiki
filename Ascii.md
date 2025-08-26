@@ -1,5 +1,10 @@
 # `ascii` tool
-The `ascii` tool allows you to generate ASCII art from text or images. First we'll explain the modes this tool can be in:
+The `ascii` tool allows you to generate ASCII art from text or images. First we'll explain the modes this tool can be in.
+
+<br>**Tip:** You can use >> to pipe the output of this tool into a file. For example:
+```bat
+ascii text "Ascii Sample!" >> myAsciiText.txt
+```
 
 ## `text`
 ```cmd
@@ -13,6 +18,17 @@ This mode generates **FIGlet** text. An example output may look like this:
   / ___ \  \__ \ | (__  | | | |    ___) | | (_| | | | | | | | | |_) | | | |  __/ |_|
  /_/   \_\ |___/  \___| |_| |_|   |____/   \__,_| |_| |_| |_| | .__/  |_|  \___| (_)
                                                               |_|
+```
+Or, with a custom font:
+```
+ ________      ________                     ________      ________       ________      ___      ___           ________  ___           ________
+|\_____  \    |\   ___ \                   |\   __  \    |\   ____\     |\   ____\    |\  \    |\  \         |\  _____\|\  \         |\  _____\
+\|____|\ /_   \ \  \_|\ \    ____________  \ \  \|\  \   \ \  \___|_    \ \  \___|    \ \  \   \ \  \        \ \  \__/ \ \  \        \ \  \__/
+      \|\  \   \ \  \ \\ \  |\____________\ \ \   __  \   \ \_____  \    \ \  \        \ \  \   \ \  \        \ \   __\ \ \  \        \ \   __\
+     __\_\  \   \ \  \_\\ \ \|____________|  \ \  \ \  \   \|____|\  \    \ \  \____    \ \  \   \ \  \  ___   \ \  \_|  \ \  \____    \ \  \_|
+    |\_______\   \ \_______\                  \ \__\ \__\    ____\_\  \    \ \_______\   \ \__\   \ \__\|\__\   \ \__\    \ \_______\   \ \__\
+    \|_______|    \|_______|                   \|__|\|__|   |\_________\    \|_______|    \|__|    \|__|\|__|    \|__|     \|_______|    \|__|
+                                                            \|_________|
 ```
 The `<TEXT>` argument specifies the text to render. We'll also list the options for this mode:
 
